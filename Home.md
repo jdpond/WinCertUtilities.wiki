@@ -2,7 +2,7 @@ The WinCertUtilities are a set of Windows batch files that facilitate the creati
 
 It includes:
 
-1. A three-tier Certificate Authority that generates Root Certificate Authority and four Registration Authorities (Email, ServerTLS, ClientTLS, Software Signing).
+1. A three-tier Certificate Authority that generates Root Certificate Authority and four Registration Authorities (Email, ServerTLS, ClientTLS, Software Signing).  For a great tutorial, check [here](http://pki-tutorial.readthedocs.org/en/latest/index.html#).  It contains a great deal of useful information about both the concepts and practical how-to's.
 
 1. Several conversion utilities.
 
