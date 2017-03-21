@@ -6,3 +6,4 @@ It includes:
 
 1. Several conversion utilities.
 
+[Here is a great guide](https://www.digitalocean.com/community/tutorials/openssl-essentials-working-with-ssl-certificates-private-keys-and-csrs) for openssl commands to do key conversions.
