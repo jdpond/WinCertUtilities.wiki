@@ -1,0 +1,1 @@
+![PSITex Logo](https://github.com/jdpond/WinCertUtilities/blob/master/NewPSITexLogo.png)
