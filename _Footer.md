@@ -1,0 +1,1 @@
+![Footer Logo](https://github.com/jdpond/WinCertUtilities/blob/master/PSITexLargeFullLogo.png)
