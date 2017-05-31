@@ -9,6 +9,8 @@ It includes:
 
 [Here is a great guide](https://www.digitalocean.com/community/tutorials/openssl-essentials-working-with-ssl-certificates-private-keys-and-csrs) for openssl commands to do key conversions.
 
+***
+## Table of Contents
 1. Create 3 Tiered Certificate Authority (CA) including 4 default Registration Authorities(RAs)
 1. Create a Certificate
 1. Sign a Certificate
@@ -16,4 +18,7 @@ It includes:
 1. Certificate Revocation Lists
 1. Using Your Certificate Structure for SSL (Apache)
 1. Using Your Certificate Structure for SSL (Tomcat/Java)
-
+1. A Little on Security
+1. Some Useful Utilities
+* **ConvertPassPrivatetoNoPassPrivate** - For removing the access password from your private certificate
+* **ConvertSignedPKCS12(PFXfromKEY-CRT)** - To create a certificate package,pfx (including chain) useful for Windows systems
